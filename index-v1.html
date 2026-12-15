@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UNDRGOODS creator playbook</title>
+<meta name="claude:search" content="A creator brief and playbook for making UGC videos for UNDRGOODS, a Dubai-born men's underwear and loungewear brand. Creators read the video framework, pick a moment and persona, borrow hook ideas and formats, and check claims and filming rules before recording. Sky-blue illustrated poster style with tabs for the brief and creator resources, including an English and Gulf Arabic word guide.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400;62..125,600;62..125,800;62..125,900&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1622);--ink:light-dark(#0e1116,#eef3f8);--mute:light-dark(#4a5361,#a9b6c6);
+--sky:light-dark(#9fd4f7,#123553);--sky2:light-dark(#d8eefc,#0f2638);--hot:light-dark(#e8401c,#ff6a45);
+--card:light-dark(#ffffff,#122131);--line:light-dark(#d7e3ee,#22364a);--soft:light-dark(#eef7fd,#0f1e2c);
+--ok:light-dark(#0f7a4a,#5fd39a);--no:light-dark(#c0291b,#ff7d6b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Archivo,system-ui,sans-serif;font-variation-settings:"wdth" 100;overflow-x:clip}
+h1,h2,h3{font-weight:900;font-variation-settings:"wdth" 118;line-height:1.05;margin:0 0 .4em;letter-spacing:-.01em}
+h1{font-size:clamp(36px,6vw,58px)}h2{font-size:clamp(28px,4vw,44px)}h3{font-size:20px;font-variation-settings:"wdth" 108}
+p{margin:0 0 .8em;max-width:68ch}a{color:inherit;text-underline-offset:3px}
+[lang=ar],.ar{font-family:"IBM Plex Sans Arabic",Tahoma,sans-serif;direction:rtl}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lede{font-size:19px;color:var(--mute);max-width:60ch}
+.sky{background:var(--sky)}.soft{background:var(--soft)}
+.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:20px;padding:10px max(5vw,16px);flex-wrap:wrap}
+.logo{font-weight:900;font-variation-settings:"wdth" 125;font-size:20px;letter-spacing:.02em}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tabs a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;text-decoration:none;font-weight:600;border:1.5px solid var(--line)}
+.tabs a[aria-current=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tabs a:focus-visible,.sub a:focus-visible{outline:3px solid var(--hot);outline-offset:2px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero svg{width:100%;height:auto;display:block}
+.big{font-size:clamp(20px,2.4vw,26px);font-weight:800;font-variation-settings:"wdth" 110;line-height:1.2;max-width:28ch;margin:18px 0}
+.big b{color:var(--hot)}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr))}
+.g2{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.card p:last-child{margin-bottom:0}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:3px 10px;border-radius:999px;background:var(--sky2);margin:0 6px 8px 0}
+.tag.hot{background:var(--hot);color:#fff}
+q,blockquote{quotes:"“" "”"}
+blockquote{margin:8px 0;padding:10px 14px;border-radius:12px;background:var(--soft);font-weight:600}
+.steps{display:grid;gap:0;counter-reset:s;border-top:2px solid var(--ink)}
+.step{display:grid;grid-template-columns:minmax(0,220px) minmax(0,1fr);gap:8px 32px;padding:22px 0;border-bottom:1px solid var(--line)}
+.step h3{display:flex;gap:12px;align-items:baseline}
+.step h3::before{counter-increment:s;content:counter(s);color:var(--hot);font-size:30px}
+.step ul{margin:6px 0 0;padding-left:18px}
+.ex{color:var(--mute);font-size:15px}
+.dd{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:16px}
+.dd ul{list-style:none;margin:0;padding:0}
+.dd li{padding:10px 0 10px 30px;border-bottom:1px solid var(--line);position:relative}
+.dd li::before{position:absolute;left:0;top:9px;font-weight:900}
+.yes li::before{content:"✓";color:var(--ok)}.nope li::before{content:"✕";color:var(--no)}
+.yes h3{color:var(--ok)}.nope h3{color:var(--no)}
+.check{list-style:none;padding:0;margin:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr))}
+.check li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 16px 16px 48px;position:relative}
+.check li::before{content:"✓";position:absolute;left:16px;top:14px;width:22px;height:22px;border-radius:50%;background:var(--hot);color:#fff;display:grid;place-items:center;font-size:13px;font-weight:900}
+.sub{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0 0}
+.sub a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:12px;text-decoration:none;font-weight:600;background:var(--card);border:1px solid var(--line)}
+.sub a[aria-current=true]{background:var(--hot);color:#fff;border-color:var(--hot)}
+.view[hidden],.pane[hidden]{display:none}
+.mom{display:grid;gap:12px}
+.mom .card{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr) minmax(0,1fr);gap:18px;align-items:start}
+.mom h3{margin-bottom:6px}
+.lbl{font-size:13px;font-weight:600;color:var(--mute);margin:0 0 4px}
+.heat{height:8px;border-radius:9px;background:var(--line);margin:8px 0 4px;overflow:hidden}
+.heat i{display:block;height:100%;background:var(--hot)}
+.fits{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.fits svg{width:100%;max-width:180px;height:auto;display:block;margin:0 auto 10px}
+.hooks{columns:2 380px;column-gap:16px}
+.hooks .card{break-inside:avoid;margin-bottom:16px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:start;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:800;font-size:14px}
+.scroll{overflow-x:auto}
+.vs{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.vs div{border-radius:12px;padding:12px 14px}
+.weak{background:light-dark(#fde9e5,#3a1712)}.strong{background:light-dark(#e3f5ea,#0f3122)}
+.note{font-size:14px;color:var(--mute)}
+.flag{border-left:4px solid var(--hot);padding:12px 16px;background:var(--soft);border-radius:0 12px 12px 0;margin:16px 0}
+footer{font-size:14px;color:var(--mute)}
+@media(max-width:820px){.hero{grid-template-columns:minmax(0,1fr)}.step{grid-template-columns:minmax(0,1fr)}.mom .card{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600;color:var(--mute)}.stack td:empty{display:none}.vs{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:no-preference){.cloud{animation:drift 14s ease-in-out infinite alternate}@keyframes drift{to{transform:translateX(14px)}}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <span class="logo">UNDRGOODS</span>
+  <nav class="tabs" aria-label="Playbook sections">
+    <a href="#brief" data-v="brief">The brief</a>
+    <a href="#resources" data-v="resources">Creator resources</a>
+  </nav>
+</div></header>
+
+<!-- ============ THE BRIEF ============ -->
+<main id="v-brief" class="view">
+
+<section class="band sky"><div class="wrap hero">
+  <div>
+    <h1>Make men forget they're wearing underwear.</h1>
+    <p class="big">Show the <b>relief</b>, not the problem. Name a moment every guy knows, then let the fabric do the talking.</p>
+    <p class="lede">This is the UNDRGOODS creator brief. Plan your video in your own words, using the framework below as a guide, not a script. Your assigned brief sets the deliverables, deadline, offer and upload link.</p>
+  </div>
+  <svg viewBox="0 0 620 470" role="img" aria-label="A pair of UNDRGOODS fitted trunks floating on a cloud, with labels: silky waistband, 4-way stretch, flatlock seams, anti-chafe leg grip">
+    <defs>
+      <linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7cc3f2"/><stop offset="1" stop-color="#cfeafd"/></linearGradient>
+      <linearGradient id="tr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2b3446"/><stop offset="1" stop-color="#151a24"/></linearGradient>
+    </defs>
+    <rect width="620" height="470" rx="26" fill="url(#sk)"/>
+    <g class="cloud" fill="#fff" opacity=".75"><circle cx="90" cy="80" r="26"/><circle cx="122" cy="70" r="34"/><circle cx="160" cy="84" r="24"/><rect x="66" y="84" width="118" height="22" rx="11"/></g>
+    <g class="cloud" fill="#fff" opacity=".6"><circle cx="500" cy="64" r="20"/><circle cx="530" cy="56" r="28"/><circle cx="562" cy="68" r="18"/><rect x="480" y="68" width="100" height="18" rx="9"/></g>
+    <!-- big cloud base -->
+    <g>
+      <ellipse cx="310" cy="420" rx="230" ry="18" fill="#5aa6d8" opacity=".35"/>
+      <g fill="#ffffff"><circle cx="170" cy="380" r="48"/><circle cx="240" cy="352" r="66"/><circle cx="330" cy="342" r="76"/><circle cx="420" cy="358" r="60"/><circle cx="480" cy="384" r="42"/><rect x="130" y="370" width="390" height="46" rx="23"/></g>
+      <path d="M140 400 Q310 432 512 400 L512 416 Q310 440 140 416Z" fill="#cfe2f1"/>
+    </g>
+    <!-- trunks -->
+    <g transform="translate(0,-8)">
+      <path d="M180 150 L440 150 L462 318 Q400 334 338 324 L310 250 L282 324 Q220 334 158 318 Z" fill="url(#tr)"/>
+      <path d="M310 150 L440 150 L462 318 Q400 334 338 324 L310 250Z" fill="#0e121a" opacity=".45"/>
+      <path d="M180 150 L168 240" stroke="#55627a" stroke-width="3" fill="none"/>
+      <path d="M310 158 Q292 210 310 250" stroke="#4b5670" stroke-width="3" fill="none" stroke-dasharray="6 5"/>
+      <path d="M160 300 Q220 316 286 306 L282 324 Q220 334 158 318Z" fill="#3a465c"/>
+      <path d="M334 306 Q400 316 460 300 L462 318 Q400 334 338 324Z" fill="#232b3a"/>
+      <rect x="174" y="118" width="272" height="40" rx="8" fill="#f2f5f8"/>
+      <rect x="310" y="118" width="136" height="40" rx="8" fill="#d6dde5"/>
+      <text x="310" y="145" text-anchor="middle" font-family="Archivo,sans-serif" font-weight="900" font-size="19" letter-spacing="3" fill="#0e1116">UNDRGOODS</text>
+    </g>
+    <!-- callouts -->
+    <g font-family="Archivo,sans-serif" font-size="15" font-weight="700" fill="#0e1116">
+      <path d="M446 128 L520 104" stroke="#0e1116" stroke-width="1.5"/><circle cx="446" cy="128" r="4" fill="#e8401c"/>
+      <text x="522" y="100">Silky</text><text x="522" y="118">waistband</text>
+      <path d="M172 196 L86 180" stroke="#0e1116" stroke-width="1.5"/><circle cx="172" cy="196" r="4" fill="#e8401c"/>
+      <text x="20" y="166">4-way</text><text x="20" y="184">stretch</text>
+      <path d="M300 214 L236 236" stroke="#fff" stroke-width="1.5"/><circle cx="300" cy="214" r="4" fill="#e8401c"/>
+      <text x="168" y="262" fill="#fff">Flatlock</text><text x="168" y="280" fill="#fff">seams</text>
+      <path d="M455 306 L540 270" stroke="#0e1116" stroke-width="1.5"/><circle cx="455" cy="306" r="4" fill="#e8401c"/>
+      <text x="508" y="244">Anti-chafe</text><text x="508" y="262">leg grip</text>
+    </g>
+  </svg>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>What makes an UNDRGOODS video sell</h2>
+  <p class="lede">Gulf audiences have sharp filters for ads. The videos that work feel like a friend telling you something useful, with a straight face and a bit of wit.</p>
+  <div class="grid" id="principles"></div>
+</div></section>
+
+<section class="band soft"><div class="wrap">
+  <h2>Video framework</h2>
+  <p class="lede">A guide, not a script. Every step is optional. Say it your way.</p>
+  <div class="steps">
+    <div class="step"><h3>Hook</h3><div><p>Stop the scroll in the first 2 seconds. Name a moment he knows, without selling anything yet.</p><blockquote>You know that thing where you spend the whole meeting trying not to adjust?</blockquote><p class="ex">See Hook ideas below. Film three different hooks for every video.</p></div></div>
+    <div class="step"><h3>Second hook</h3><div><p>Open a loop, or stack a second reason to keep watching.</p><ul><li>"…and it's not your fault."</li><li>"I tested this through a Dubai August. Here's what happened."</li></ul></div></div>
+    <div class="step"><h3>The moment</h3><div><p>Make the pain specific and real. One sentence. Don't dwell on it, and don't act it out in detail.</p><ul><li>"If you have [ride-up / chafing / a waistband that rolls], you've probably just accepted it."</li><li>"In 45° heat, cotton turns into a wet towel by lunch."</li></ul></div></div>
+    <div class="step"><h3>The reframe</h3><div><p>The big turn: it isn't your body, it's your fabric. This earns trust before you mention the brand.</p><ul><li>"Your problem isn't [your thighs / sweating too much]. It's that you're wearing cotton."</li><li>"I didn't have a skin problem. I had an underwear problem."</li></ul></div></div>
+    <div class="step"><h3>Why it works</h3><div><p>Feel first, then the feature, then the proof. Pick one or two points from The fabric in Creator resources.</p><ul><li>"It's TENCEL™ Micromodal, made from beech wood fibres. Three times softer than cotton, and it breathes."</li><li>Show it: stretch the waistband, rub the fabric to camera, close-up of the leg grip.</li></ul></div></div>
+    <div class="step"><h3>The relief</h3><div><p>Show the absence of the problem. This is the payoff your hook promised.</p><ul><li>"Three-hour meeting. Didn't adjust once."</li><li>"Walked from the car park in August and forgot I was sweating."</li></ul></div></div>
+    <div class="step"><h3>Call to action</h3><div><p>Calm and confident. Use only the offer and link your brief gives you.</p><ul><li>"Get one pair. If the fit's wrong, they'll sort it."</li><li>"Link's below. Your drawer will thank you."</li></ul></div></div>
+  </div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Pick your moment</h2>
+  <p class="lede">Every UNDRGOODS video starts from one of these seven moments. Pick the one that is most true to you. The bar shows how strongly men feel it.</p>
+  <div class="mom" id="moments"></div>
+</div></section>
+
+<section class="band sky"><div class="wrap">
+  <h2>Know the fits</h2>
+  <p class="lede">Three cuts of underwear, all in the same fabric, sizes S to 5XL. Say which one you're wearing.</p>
+  <div class="fits" id="fits"></div>
+  <div class="card" style="margin-top:16px"><h3>Loungewear</h3><p>Lounge T-shirt, long-sleeve T-shirt, lounge pants, lounge shorts and lounge sets, in the same Micromodal. The angle is "on enough for a 9am Zoom, off enough for a 9pm couch." It works for WFH, flights, sleep and gifting.</p></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Hook ideas</h2>
+  <p class="lede">Starting points, not proven winners. Rewrite them in your voice, and make sure the rest of the video pays off what the hook promises.</p>
+  <div class="hooks" id="hooks"></div>
+</div></section>
+
+<section class="band soft"><div class="wrap">
+  <h2>Ways to tell your story</h2>
+  <div class="grid" id="formats"></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <h2>Read before filming: claims</h2>
+  <p class="lede">The fabric is the proof. Talk about how it feels and what it does, never about what it does to your health.</p>
+  <div class="dd">
+    <div class="card yes"><h3>Say this</h3><ul>
+      <li>Made from TENCEL™ Micromodal (95% Micromodal, 5% elastane)</li>
+      <li>3x softer than cotton</li>
+      <li>Breathable, moisture-wicking and featherlight</li>
+      <li>4-way stretch that moves with you, no ride-up</li>
+      <li>Flatlock seams and an anti-chafe leg grip</li>
+      <li>Fibres from beech wood</li>
+      <li>Sizes S to 5XL</li>
+      <li>Born in Dubai, made for Gulf heat</li>
+      <li>Your own honest experience, in your own words</li>
+    </ul></div>
+    <div class="card nope"><h3>Don't say this</h3><ul>
+      <li>Any health or body claim: testosterone, fertility, hormones, "cures" rashes or skin conditions</li>
+      <li>"Clinically proven", "doctor approved", "antibacterial"</li>
+      <li>"Premium". The brand never uses this word.</li>
+      <li>Wash counts or "lasts forever" unless it's your own real experience</li>
+      <li>Prices, discount codes or guarantees that aren't in your brief</li>
+      <li>Other brands by name, or their logos on screen</li>
+      <li>Invented reviews or experiences you didn't have</li>
+      <li>Crude, toilet or shock humour</li>
+    </ul></div>
+  </div>
+  <div class="flag"><strong>Disclose it.</strong> Mark paid or gifted content as an ad, in the video and the caption, as your platform and country require (in the UAE that's a clear "Ad" / "إعلان" label). If you want to use a benefit line that isn't listed here, send it to your UNDRGOODS contact before you film.</div>
+</div></section>
+
+<section class="band sky"><div class="wrap">
+  <h2>Before you hit record</h2>
+  <ul class="check">
+    <li><strong>Film vertically.</strong> 9:16, 1080p or 4K, 30fps, HDR off.</li>
+    <li><strong>Light from the front.</strong> Face a window. No harsh overhead light, no backlight.</li>
+    <li><strong>Clean audio.</strong> Quiet room, AC off while talking, mic close to you.</li>
+    <li><strong>Show the fabric.</strong> Get close-ups: waistband stretch, fabric texture, leg grip, the tag. Hold each shot 3 seconds.</li>
+    <li><strong>Keep it tasteful.</strong> Meta rejects underwear ads that are too revealing. Show fit over lounge shorts or on a flat lay. If you wear it on camera, frame waist to mid-thigh, no posing and no close-ups of the crotch.</li>
+    <li><strong>One language per video.</strong> English or Gulf Arabic. Don't mix digit styles in captions.</li>
+    <li><strong>Leave room to edit.</strong> Pause between lines and hold actions a beat longer.</li>
+    <li><strong>Send clean files.</strong> Also export a version with no music, captions, filters or watermark, and send raw clips if your agreement asks for them.</li>
+  </ul>
+</div></section>
+
+</main>
+
+<!-- ============ RESOURCES ============ -->
+<main id="v-resources" class="view" hidden>
+<section class="band sky"><div class="wrap">
+  <h1>Creator resources</h1>
+  <p class="lede">Use what helps your video. The filming rules are in The brief.</p>
+  <nav class="sub" aria-label="Resource topics">
+    <a href="#audience" data-p="audience">Who you're talking to</a>
+    <a href="#fabric" data-p="fabric">The fabric</a>
+    <a href="#hooks-guide" data-p="hooks-guide">Hooks</a>
+    <a href="#words" data-p="words">Voice &amp; Arabic</a>
+    <a href="#facts" data-p="facts">Product facts</a>
+  </nav>
+</div></section>
+
+<section class="band pane" id="p-audience"><div class="wrap">
+  <h2>He's not a gym hero. He's a guy in his actual day.</h2>
+  <p class="lede">Men aged 20 to 40 in the UAE and Saudi Arabia. They trust people like them over celebrities, and they read reviews before buying. In the Gulf, spending on yourself is fine when it's about performing better, not treating yourself.</p>
+  <div class="vs" style="margin:20px 0"><div class="weak"><p class="lbl">Avoid</p>"Treat yourself to luxury comfort."</div><div class="strong"><p class="lbl">Say</p>"You wouldn't use a cheap tool for an important job."</div></div>
+  <h3 style="margin-top:28px">Underwear personas</h3>
+  <div class="grid" id="pu"></div>
+  <h3 style="margin-top:32px">Loungewear personas</h3>
+  <div class="grid" id="pl"></div>
+  <div class="flag"><strong>Problem first, UNDRGOODS second.</strong> Most viewers have never heard of the brand. Open with the moment, not the product. Product-first openings only work when your brief targets people who already know UNDRGOODS.</div>
+</div></section>
+
+<section class="band pane" id="p-fabric" hidden><div class="wrap">
+  <h2>The magic is in the fabric</h2>
+  <p class="lede">Answer three questions in your video: what's behind the problem, why you chose UNDRGOODS, and why that detail matters.</p>
+  <div class="g2" id="fab"></div>
+  <h3 style="margin-top:32px">Cotton vs Micromodal, in plain words</h3>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th>In the moment</th><th>Cotton</th><th>UNDRGOODS Micromodal</th></tr></thead>
+    <tbody>
+      <tr><td>Midday heat</td><td>Soaks up sweat and stays wet</td><td>Wicks it away and breathes</td></tr>
+      <tr><td>Long meeting</td><td>Bunches, rides up, rolls at the waist</td><td>4-way stretch stays in place</td></tr>
+      <tr><td>Leg day</td><td>Seams rub, legs roll up</td><td>Flatlock seams, leg grip stays down</td></tr>
+      <tr><td>After washing</td><td>Turns rough and stiff</td><td>Smooth fibre stays soft</td></tr>
+      <tr><td>On skin</td><td>Heavy when damp</td><td>Featherlight, barely there</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Keep claims about how the fabric feels and performs. Never link it to health outcomes.</p>
+</div></section>
+
+<section class="band pane" id="p-hooks-guide" hidden><div class="wrap">
+  <h2>A hook is three things at once</h2>
+  <p class="lede">What they see, what they hear, and what they read on screen, all in the first two seconds. Make all three say the same thing.</p>
+  <div class="g2">
+    <div class="card"><h3>What makes a hook work</h3><ul>
+      <li>It names one specific moment, not "comfort"</li>
+      <li>It works on mute, because the text on screen carries it</li>
+      <li>It sounds like something you'd say to a friend</li>
+      <li>It makes a promise the video keeps</li>
+      <li>The first frame is moving, not a logo or a slow intro</li>
+      <li>It's about him, not about the brand</li>
+    </ul></div>
+    <div class="card"><h3>Keep them watching</h3><p>Re-hook around second 5 and second 10: a new fact, a visual change, a twist. "And here's the part nobody tells you…"</p><h3 style="margin-top:18px">Film three hooks</h3><p>Shoot three different openings for the same body. The editor tests them against each other, and one usually wins by a mile.</p></div>
+  </div>
+  <h3 style="margin-top:32px">Weak vs strong</h3>
+  <div class="mom" id="vs"></div>
+  <h3 style="margin-top:32px">One starting line for each moment</h3>
+  <div class="scroll"><table class="stack"><thead><tr><th>Moment</th><th>Open with</th><th>Pay it off with</th></tr></thead><tbody id="starts"></tbody></table></div>
+  <div class="g2" style="margin-top:32px">
+    <div class="card"><h3>How to find hooks</h3><ul>
+      <li>Read UNDRGOODS reviews and copy the exact words men use</li>
+      <li>Read comments under underwear videos: the complaints are hooks</li>
+      <li>Say out loud the thing you'd never admit to a colleague</li>
+      <li>Use a number from your own day: the temperature, the meeting length, the flight time</li>
+      <li>Start mid-scene, as if the story has already begun</li>
+    </ul></div>
+    <div class="card"><h3>Before you film, ask yourself</h3><ul>
+      <li>Would I stop scrolling for this?</li>
+      <li>Does it work with the sound off?</li>
+      <li>Is it one specific moment?</li>
+      <li>Did I avoid showing the embarrassing bit?</li>
+      <li>Does the end pay off the hook?</li>
+      <li>Did I mention the fabric, and show it?</li>
+      <li>Is every claim on the Say this list?</li>
+      <li>Is the ad label on?</li>
+    </ul></div>
+  </div>
+</div></section>
+
+<section class="band pane" id="p-words" hidden><div class="wrap">
+  <h2>Sound like a clever friend, not an ad</h2>
+  <p class="lede">Witty, effortless, confident. Deliver the line like the viewer already gets the joke. Short sentences. No exclamation-mark shouting.</p>
+  <div class="dd">
+    <div class="card yes"><h3>The voice is</h3><ul><li>Playful, not childish</li><li>Confident, not cocky</li><li>Relatable, not salesy</li><li>Local, not a Gulf cliché</li><li>Observational humour about wedgies, sweat and rolling waistbands</li></ul></div>
+    <div class="card nope"><h3>The voice is not</h3><ul><li>"Premium", "luxury", "treat yourself"</li><li>Spa-like or soft-focus</li><li>Macho or bragging</li><li>Crude or shock humour</li><li>Generic "Love it! 5 stars!" energy</li></ul></div>
+  </div>
+  <h3 style="margin-top:32px">What real customers say</h3>
+  <p class="note">Reviews from undrgoods.com. Use them as a guide to tone. Don't present them as your own words.</p>
+  <div class="grid" id="quotes"></div>
+
+  <h3 style="margin-top:32px">Filming in Arabic</h3>
+  <p>Speak casual Gulf dialect (عامية), not formal فصحى. It should sound like something a Saudi guy would say to his friend. Keep <strong>UNDRGOODS</strong> and <strong>TENCEL™ Micromodal</strong> in English; "مايكرومودال" is fine when you're speaking.</p>
+  <div class="g2">
+    <div class="card"><h3>Say / avoid</h3><div class="scroll"><table><thead><tr><th>Say</th><th>Avoid</th></tr></thead><tbody id="dia"></tbody></table></div></div>
+    <div class="card"><h3>Brand words</h3><div class="scroll"><table><thead><tr><th>English</th><th>Arabic</th></tr></thead><tbody id="glos"></tbody></table></div></div>
+  </div>
+  <p class="note">In Saudi videos, use riyals if a price is mentioned in your brief. Never quote AED to a Saudi audience.</p>
+</div></section>
+
+<section class="band pane" id="p-facts" hidden><div class="wrap">
+  <h2>Product facts</h2>
+  <div class="g2">
+    <div class="card"><h3>Fabric</h3><p>95% TENCEL™ Micromodal, 5% elastane. TENCEL™ and Micromodal are Lenzing trademarks: write them with the ™ in captions.</p></div>
+    <div class="card"><h3>Sizes</h3><p>S, M, L, XL, XXL, 3XL, 4XL, 5XL. Kids' range 6–8Y to 12–14Y.</p></div>
+    <div class="card"><h3>Underwear colours</h3><p>Black, White, Navy, Grey, Forest, Burgundy, and a multi-colour pack.</p></div>
+    <div class="card"><h3>Packs</h3><p>Underwear comes in 3, 6 and 9 packs. Socks and lounge pieces have their own packs and bundles.</p></div>
+    <div class="card"><h3>UAE service</h3><p>Free return and exchange within 14 days. Free shipping in the UAE above 200 AED. Delivery across the UAE within 48 hours.</p></div>
+    <div class="card"><h3>Markets</h3><p>UAE, Saudi Arabia, Kuwait, Qatar and Bahrain. Terms and currency differ by country.</p></div>
+    <div class="card"><h3>The founders</h3><p>Three friends from tech who were fed up with expensive underwear that felt like sandpaper. Born in Dubai, built for Gulf heat.</p></div>
+    <div class="card"><h3>Find them</h3><p>undrgoods.com · Instagram @undrgoods · TikTok @undrgoods</p></div>
+  </div>
+  <div class="flag"><strong>Prices, offers and guarantees change.</strong> Only mention the price, discount or fit guarantee your assigned brief gives you, worded exactly as it is there.</div>
+</div></section>
+</main>
+
+<footer class="band soft"><div class="wrap">UNDRGOODS creator brief · December 2026. Your assigned brief sets the deliverables, deadline, offer and upload link. Questions about a claim go to your UNDRGOODS contact before you film.</div></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const principles=[
+ ["Specific","One real moment beats ten adjectives. \"Ride-up in a 3-hour meeting\", not \"super comfy\"."],
+ ["Relief, not cringe","Never act out the embarrassing bit. Show the guy who didn't have to adjust."],
+ ["Felt, then proved","Say how it feels first, then the feature, then show it: stretch it, touch it, wear it."],
+ ["Not ad-like","Film it like you'd tell a friend. Phone camera, real room, real day."],
+ ["Gulf-real","The heat is real. Car parks, malls, majlis, long-haul flights. No clichés."],
+ ["Dry wit","Observational, self-aware, deadpan. The punchline lands quietly."],
+ ["Pays off","Whatever the hook promises, the ending delivers."],
+ ["Honest","Your real experience. If you didn't feel it, don't say it."]
+];
+$('#principles').innerHTML=principles.map(([t,d])=>`<div class="card"><h3>${t}</h3><p>${d}</p></div>`).join('');
+
+const moments=[
+ ["The summer walk","Disgust and dread",95,"Primary trigger for Gulf audiences","\"Cotton underwear in 45° heat should be illegal.\"","\"I forgot I was sweating.\"","A man walking out into midday heat: the audience knows the feeling with no words."],
+ ["The mid-meeting reach","Private embarrassment",75,"Cold audiences","\"I spend half my workday adjusting and hoping nobody notices.\"","\"I didn't have to adjust once.\"","A confident guy through a long meeting, no fidgeting. Never show the adjust."],
+ ["The gym aftermath","Performance frustration",72,"Men comparing gear","\"My inner thighs are wrecked after leg day.\"","\"Trained all week without irritation.\"","Use performance words: the last piece of kit you haven't upgraded."],
+ ["End-of-day skin check","Blaming his body",65,"Best for teaching","\"I thought my thighs were the problem.\"","\"I didn't have a skin problem. I had an underwear problem.\"","The reframe: it's not your body, it's your fabric. No hard sell."],
+ ["The first-wash letdown","Betrayal, cynicism",62,"Sceptics close to buying","\"Paid good money, and after a few washes it felt like the cheap ones.\"","\"I was sceptical. It's real.\"","Demonstrate, don't claim: show a pair you've worn for months."],
+ ["The long flight","Slow frustration",55,"Travellers","\"By hour six I'm counting the minutes.\"","\"I landed feeling like I'd just changed.\"","Packing, airport, seat. The only underwear you pack now."],
+ ["Drawer roulette","Mild guilt",35,"The easiest cold opener","\"I'm still wearing the same 5-pack from three years ago.\"","\"Should have done this years ago.\"","Pan across a tired drawer. Recognition, no pain needed."]
+];
+$('#moments').innerHTML=moments.map(([t,e,h,s,real,res,dir])=>`<div class="card"><div><h3>${t}</h3><span class="tag">${e}</span><span class="tag">${s}</span><div class="heat" aria-label="Intensity ${h} of 100"><i style="width:${h}%"></i></div></div><div><p class="lbl">How he says it</p><p>${real}</p><p class="lbl">How it resolves</p><p>${res}</p></div><div><p class="lbl">Show it like this</p><p>${dir}</p></div></div>`).join('');
+
+const trunk=(leg,loose)=>{const l=leg?52:0,w=loose?20:0;return `<svg viewBox="0 0 200 ${150+l}" aria-hidden="true"><rect x="30" y="10" width="140" height="22" rx="5" fill="var(--ink)"/><path d="M${30-w/2} 32 L${170+w/2} 32 L${180+w} ${110+l} Q${150} ${118+l} ${112} ${114+l} L100 72 L88 ${114+l} Q50 ${118+l} ${20-w} ${110+l} Z" fill="var(--ink)" opacity=".85"/>${loose?'<g fill="var(--bg)"><circle cx="100" cy="44" r="2.5"/><circle cx="100" cy="56" r="2.5"/></g>':''}</svg>`};
+const fits=[
+ ["Long Fitted Trunk","More coverage, zero bunching.","Snug quad fit with extra leg. Best for gym, bigger thighs and long days.",trunk(1,0)],
+ ["Fitted Trunk","Stays where it's supposed to.","The classic trunk length. Best for work, travel and every day.",trunk(0,0)],
+ ["Relaxed Boxer","More room to breathe. Literally.","Loose fit with a buttoned fly. Best for lounging and sleep.",trunk(0,1)]
+];
+$('#fits').innerHTML=fits.map(([n,l,d,s])=>`<div class="card">${s}<h3>${n}</h3><p><strong>${l}</strong></p><p>${d}</p></div>`).join('');
+
+const hooks=[
+ ["Problem callout",["If your underwear rolls down by lunch, keep watching.","Cotton underwear in 45° heat should be illegal."]],
+ ["Persona callout",["Guys who never skip leg day, this one's for you.","Bigger guys: most 3XL is really an XL. Not this one."]],
+ ["Confession",["I laughed at the price. Then I put them on.","I was the guy who bought the cheapest 5-pack. For years."]],
+ ["Result first",["Three-hour meeting. Didn't adjust once.","Twelve hours of travel and I landed feeling fresh."]],
+ ["Question",["You know that thing where you spend all meeting trying not to adjust?","If your underwear could talk, what would it say about you?"]],
+ ["Reframe",["It's not your thighs. It's your fabric.","You don't have a sweat problem. You have a cotton problem."]],
+ ["Highly agreeable",["Nobody talks about what Gulf summer does to your underwear."]],
+ ["Warning",["Don't buy this underwear. Unless you're tired of adjusting six times a day."]],
+ ["Story",["It was leg day. My underwear had other plans.","My wife bought me loungewear for my birthday. I've been wearing it since."]],
+ ["Visual stunt",["Pull open a drawer of stretched-out pairs and tip it into the bin.","Stretch the waistband four ways to camera, then let it snap back.","Show your car thermometer at 47°, then step outside."]]
+];
+$('#hooks').innerHTML=hooks.map(([t,ls])=>`<div class="card"><h3>${t}</h3>${ls.map(l=>t==='Visual stunt'?`<p class="ex">${l}</p>`:`<blockquote>${l}</blockquote>`).join('')}</div>`).join('');
+
+const formats=[
+ ["Talking to camera","You, the phone, one honest story. The workhorse format."],
+ ["Day-in-the-life wear test","Morning, commute, heat, meeting, gym, couch. End with \"forgot I had them on\"."],
+ ["Drawer purge","The old drawer out, UNDRGOODS in. Works for sceptics and cold audiences."],
+ ["Feel demo","Close-ups of stretch, texture and waistband, with a voiceover on the fabric."],
+ ["Green screen","Talk over a weather app at 46°, or over real UNDRGOODS reviews."],
+ ["Comment reply","Answer a real question: \"Is there loungewear that actually works in Gulf heat?\""],
+ ["Pack with me","Long-haul or business trip. What goes in the bag and why."],
+ ["Gift reaction","A partner gives him loungewear. Sceptical, then converted."],
+ ["Skit","A two-person scene that shows the relief: the guy who isn't fidgeting."],
+ ["Unboxing","First touch, first stretch, first wear. Keep it quick."],
+ ["Voiceover","B-roll of your day with you narrating the moment and the fix."]
+];
+$('#formats').innerHTML=formats.map(([t,d])=>`<div class="card"><h3>${t}</h3><p>${d}</p></div>`).join('');
+
+const pu=[
+ ["The Athlete","Gym, running, cycling. Chafing, ride-up, sweat-soaked cotton.","Vaseline before every long run.","Gym aftermath"],
+ ["The Comfort Seeker","Desk or hybrid worker, used to rolling waistbands and bunching.","Forgot I was even wearing them.","Mid-meeting reach"],
+ ["The BioHacker","Tracks his sleep and recovery. Wants nothing synthetic and hot on his skin.","Clean on my skin.","End-of-day skin check"],
+ ["The Corporate Optimizer","Suit for 10 hours, long-haul flights. Wants an invisible layer.","If I'm thinking about my underwear in a meeting, I've lost.","Mid-meeting reach"],
+ ["The Size Seeker","2XL to 5XL, an afterthought to most brands.","Most 3XL brands are just 1XLs.","Summer walk"],
+ ["The Drawer Purge Sceptic","Sees underwear as a commodity. Hates being sold to.","I was a sceptic.","First-wash letdown"]
+];
+const pl=[
+ ["WFH Guy","Won't wear full clothes all day, but hates looking sloppy.","9am Zoom, 9pm Netflix, same outfit.","Mid-meeting reach"],
+ ["Travel Optimizer","Airports and long-haul. Hates travel grime and baggy knees.","Felt fresh after 12 hours of transit.","Long flight"],
+ ["Sleep BioHacker","Fixed the mattress and the tracker, still sleeps in hot cotton.","The missing link.","End-of-day skin check"],
+ ["The Gift Convert","Didn't need new clothes until he wore them.","I laughed at the price until I put them on.","First-wash letdown"],
+ ["The Lounger","Dubai or Riyadh urbanite. Off-duty is still a look.","Couch to coffee shop, no change.","Drawer roulette"],
+ ["Comfort Purist","Lives in loungewear. Burned by pilling and saggy joggers.","Still feels new.","First-wash letdown"]
+];
+const pc=([n,d,q,m])=>`<div class="card"><h3>${n}</h3><p>${d}</p><blockquote>${q}</blockquote><span class="tag">Best moment: ${m}</span></div>`;
+$('#pu').innerHTML=pu.map(pc).join('');$('#pl').innerHTML=pl.map(pc).join('');
+
+const fab=[
+ ["Breathes in Gulf heat","Summer walk, gym","Natural fibre that wicks moisture and lets air through, so it doesn't turn into a wet towel by noon.","Lead with how you felt outside, then explain the fabric. The feeling is the hook; the fibre is the proof."],
+ ["3x softer than cotton","Comfort, first touch","TENCEL™ Micromodal fibres are much finer than cotton, so the fabric feels smooth and featherlight.","\"It feels like wearing nothing, which is exactly the point.\""],
+ ["Stays put","Meetings, ride-up","4-way stretch moves with your body, and the leg grip holds without digging in.","Show it: squat, sit, stand, walk. No adjusting."],
+ ["Nothing rubs","Leg day, bigger guys","Flatlock seams lie flat, and the long fitted leg stops thighs rubbing.","\"Leg day used to end with red thighs. Not anymore.\""],
+ ["Stays soft","Sceptics","The smooth fibre doesn't go stiff and rough the way cotton does after washing.","Only use a time or wash count if it's your own. Show a pair you've worn for months."],
+ ["Born in Dubai","Local pride","Made by a Gulf brand for six months of 45° heat, not a foreign brand guessing at it.","Say it once, calmly. No flags, no clichés."]
+];
+$('#fab').innerHTML=fab.map(([t,u,w,l])=>`<div class="card"><span class="tag hot">${u}</span><h3>${t}</h3><p>${w}</p><p class="lbl">Make it your own</p><p>${l}</p></div>`).join('');
+
+const vs=[
+ ["\"These are the comfiest underwear ever.\"","\"I sat through a 3-hour board meeting and didn't adjust once.\""],
+ ["\"Check out UNDRGOODS, use my code.\"","\"It's not your thighs. It's your fabric.\""],
+ ["\"Super soft and breathable fabric.\"","\"Walked from the car park in August and forgot I was sweating.\""]
+];
+$('#vs').innerHTML=vs.map(([w,s])=>`<div class="vs"><div class="weak"><p class="lbl">Weak</p>${w}</div><div class="strong"><p class="lbl">Strong</p>${s}</div></div>`).join('');
+
+const starts=[
+ ["Summer walk","\"It's 46° and I'm wearing…\"","Step outside, walk, and say what you don't feel."],
+ ["Mid-meeting reach","\"Nobody tells you this about long meetings.\"","Cut to you, still and relaxed, hours later."],
+ ["Gym aftermath","\"Leg day used to cost me two days.\"","Post-workout: dry, no redness, no rush."],
+ ["Skin check","\"I blamed my body for years.\"","The reframe, then the fabric."],
+ ["First-wash letdown","\"Every 'soft' pair I've bought went rough.\"","A pair you've worn for months, still soft."],
+ ["Long flight","\"12 hours, one outfit.\"","Arrivals, fresh. \"The only pair I pack now.\""],
+ ["Drawer roulette","\"Let's look at my underwear drawer.\"","The new drawer. \"Should've done this years ago.\""]
+];
+$('#starts').innerHTML=starts.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('');
+
+const quotes=["It's like I'm wearing nothing.","I wore them on a long flight and I felt fresh throughout.","So soft, comfortable, and most importantly, DOES NOT RIDE UP.","I literally threw out all of my other underwear.","More like UNDRRATED.","Lighter, more breathable and softer than anything I've seen.","Soft from day one… and still soft.","No more public adjustments."];
+$('#quotes').innerHTML=quotes.map(q=>`<blockquote>${q}</blockquote>`).join('');
+
+const dia=[["لا عاد تنام…","وقف تنام…"],["جرّب / بدّله","انتقل لـ…"],["اسمعني","اسمع هذا"],["ما يلصق","ما يلتصق"],["تظبيط","تعديلة"],["يتزحلق","ينزلق"],["حزام ما يحزّ","حزام ما يضغط"],["بعزّ الحر","بالحر"],["رجولك","فخوذك"],["غيّرت","طوّرت"]];
+$('#dia').innerHTML=dia.map(([a,b])=>`<tr><td lang="ar">${a}</td><td lang="ar">${b}</td></tr>`).join('');
+const glos=[["Ridiculous Comfort","الراحة الخرافيّة"],["3x softer than cotton","أنعم من القطن بـ3 مرات"],["Breathable","يهوّي وما يكتم"],["Featherlight","خفيف كالريشة"],["Doesn't stick","ما يلصق"],["Zero ride-up","ما تضايقك"],["Long Fitted Trunks","سروال داخلي طويل"],["Fitted Trunks","سروال داخلي قصير"],["Relaxed Boxer","الريلاكس"],["Loungewear","ملابس الاسترخاء"],["Risk-free comfort","راحة بلا مخاطرة"]];
+$('#glos').innerHTML=glos.map(([a,b])=>`<tr><td>${a}</td><td lang="ar">${b}</td></tr>`).join('');
+
+/* routing */
+const panes=['audience','fabric','hooks-guide','words','facts'];
+const route=()=>{
+  const h=location.hash.slice(1)||'brief';
+  const res=h==='resources'||panes.includes(h);
+  const pane=panes.includes(h)?h:'audience';
+  $('#v-brief').hidden=res;$('#v-resources').hidden=!res;
+  document.querySelectorAll('.tabs a').forEach(a=>a.setAttribute('aria-current',String(a.dataset.v===(res?'resources':'brief'))));
+  panes.forEach(p=>{$('#p-'+p).hidden=p!==pane});
+  document.querySelectorAll('.sub a').forEach(a=>a.setAttribute('aria-current',String(a.dataset.p===pane)));
+};
+addEventListener('hashchange',()=>{route();scrollTo(0,0)});
+route();
+}
+</script>
+</body>
+</html>
